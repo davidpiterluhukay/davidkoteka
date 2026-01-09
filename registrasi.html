@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>ALP_DAVIDPIETER</title>
+        <link href="assets/style.css" rel="stylesheet" />
+        
+    </head>
+    <body class="bcg3">
+        <div class="login">
+            <form method="post" action="verifikasi.php" >
+                <h1>KoTeKa</h1>
+                <p>
+                    <div class="logo"></div>
+                </p>
+                
+                <table>
+                    
+                    <tr>
+                        <td colspan="3">
+                            <p>
+                                <fieldset>
+                                    <legend>Nama Lengkap</legend>
+                                    <input type="text" name="user_nama" placeholder="Nama Lengkap" class="long_input" required />
+                                </fieldset>
+                                
+                            </p>
+                        </td>
+                        
+                    </tr>
+                    
+                    <tr>
+                        <td colspan="3">
+                           
+                                <fieldset>
+                                    <legend>Tempat Lahir</legend>
+                                    <input type="text" name="user_tempat_lahir" placeholder="Tempat" class="long_input" />
+                                </fieldset>
+                                
+                                
+                           
+                        </td>
+                       
+                    </tr>
+                    <tr>
+                       
+                        <td>
+                           
+                                <fieldset>
+                                    <legend>Tanggal Lahir</legend>
+                                    <input type="number" name="user_tgl_lahir" min="1" max="31" placeholder="Tgl" class="short_input" style="width: 80px;" />
+                                </fieldset>
+                               
+                                
+                              
+                           
+                        </td>
+                        <td>
+                          
+                                <fieldset>
+                                    <legend>Bulan Lahir</legend>
+                                     <select name="user_bln_lahir" style="width: 100px;">
+                                    <option value = '01'>Januari</option>
+                                    <option value = '02'>Februari</option>
+                                    <option value = '03'>Maret</option>
+                                    <option value = '04'>April</option>
+                                    <option value = '05'>Mei</option>
+                                    <option value = '06'>Juni</option>
+                                    <option value = '07'>Juli</option>
+                                    <option value = '08'>Agustus</option>
+                                    <option value = '09'>September</option>
+                                    <option value = '10'>Oktober</option>
+                                    <option value = '11'>November</option>
+                                    <option value = '12'>Desember</option>
+                                </select>
+                                </fieldset>
+                               
+                           
+                        </td>
+                         <td>
+                           
+                                <fieldset>
+                                    <legend>Tahun Lahir</legend>
+                                     <input type="number" name="user_thn_lahir" placeholder="Tahun" class="short_input" min="1945" max="2015" style="width: 80px;" />
+                                </fieldset>
+                               
+                           
+                        </td>
+                        
+                    </tr>
+                    <tr>
+                        <td colspan="3">
+                           
+                                <fieldset>
+                                    <legend>Email</legend>
+                                    <input type="email" class="long_input" name="user_email" placeholder="xyz@email.com" required >
+                                </fieldset>
+                                
+                                
+                           
+                        </td>
+                       
+                    </tr>
+                    <tr>
+                        <td colspan="3">
+                          
+                                <fieldset>
+                                    <legend>Nomor WA</legend>
+                                    <input type="text" class="long_input" name="user_hp" placeholder="+62xxxxxxxx" required >
+                                </fieldset>
+                                
+                                
+                           
+                        </td>
+                       
+                    </tr>
+                    
+                </table>
+
+                <p>
+               
+                    <input type="submit" value="Daftar" class="button" />
+               
+                </p>
+                
+               
+
+            </form>          
+            <!-- </form> -->
+             <p>Sudah punya akun? silahkan login!</p>
+             <p>
+                <a href="index.html" class="ungu">
+                    <button name="kirim" class="button ungu" >Login</button>
+                </a>
+            </p>
+        </div>
+
+    </body>
+    <script src="assets/login.js"></script>
+</html>
